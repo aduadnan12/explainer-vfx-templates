@@ -1,22 +1,18 @@
-# Explainer VFX Templates
+# Explainer VFX Templates (Pro V3.1)
 
-Reusable visual effects, motion-graphic templates, pacing rhythm, and retention structure for Hindi/Hinglish and English documentary explainers, YouTube long-form essays, and 9:16 Reels.
+High-velocity 2D motion graphics, burning newspaper fire VFX, forceful desk paper slams with yellow highlight sweeps, 10 animated background templates, 15 pro transitions, 25 modular VFX templates, and frame-accurate SFX choreography for Hindi/Hinglish and English documentary explainers, YouTube essays, and 9:16 Reels.
 
 ## What's Included
 
-- **`SKILL.md`** — Full reusable agent skill with 5 core pacing/retention rules, 8 VFX & motion-graphic templates, workflow steps, and gotchas.
-- **`Explainer_VFX_Templates_Handbook.pdf`** — 3-page visual playbook with the 5-act retention diagram, color swatches, Dhruv Rathee (`2027 Will Be Brutal`) timestamped case study, and production checklist.
+- **`SKILL.md` (Pro V3.1)** — Full reusable agent skill with 7 pacing/velocity rules, 17-event SFX sync engine, 10 animated backgrounds, 15 transitions, 25 VFX templates (including Burning Newspaper Fire & Key-Point Paper Slam + Yellow Highlighter), workflow steps, and gotchas.
+- **`Explainer_VFX_Templates_Handbook.pdf`** — Visual reference playbook with 5-act retention diagram, color swatches, Dhruv Rathee (`2027 Will Be Brutal`) timestamped case study, and production checklist.
 
-## 8 Core VFX Modules
+## Highlights in Pro V3.1
 
-1. Opening 3D Metaphor Cinema (0:00–0:45)
-2. Topic-Matched Studio Backdrop (A-Roll Cutout)
-3. Floating Device Mockup & Particle Stage
-4. Live Research Document Highlighter Sweep (yellow/teal markers)
-5. Fanned Paper Stack Reveal (`#121417` to `#1c2026` dark desk)
-6. Zoom-to-Number Chart Pan (`easeInOutCubic`)
-7. Rounded Reaction Frame (meme pattern interrupt)
-8. Minimal Source-Credit Pill (`COURTESY:`)
+- **Key-Point Paper Slam & Yellow Line Highlight (Template 25):** Whenever a core point is spoken, slams a topic-specific document sheet onto the dark desk (`#121417 → #1c2026`) with heavy paper-slap SFX + live yellow highlighter sweep (`rgba(255, 230, 0, 0.58)`).
+- **Burning Newspaper / Paper Fire Reveal (Template 17 & Transition 01):** Molten ember burn (`#ff6a00 → #ffd166`) with sparks, ash curl, and match-strike + crackling flame whoosh SFX.
+- **10 Animated Background Templates:** Evidence desk, blueprint grid, neon tech circuits, vintage halftone newspaper wall, topo/radar map, crumpled parchment, kinetic type wall, smoky arena, code/ticker rain, and CRT/VHS canvas.
+- **15 Pro Transitions & 17-Event SFX Sync Engine:** Frame-accurate `-1f` to `-2f` audio lead timing, `-14 LUFS` loudness target, and silence-drop impact discipline.
 
 ## Quick Trigger Prompt
 
