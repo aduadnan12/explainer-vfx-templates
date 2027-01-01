@@ -11,6 +11,17 @@ A complete **All-Paper & Vintage Newspaper** Netflix documentary production blue
 - Producing **Paper Trail** investigative documentaries, historical deep dives, geopolitics, crisis explainers, or high-retention 9:16 Reels & 16:9 YouTube episodes.
 - Whenever a video requires a cohesive **hand-crafted newspaper, archival dossier, and printed paper-map world** paired with Netflix documentary pacing and tactile paper/ink sound design.
 
+## Mandatory Netflix Documentary Story Flow (Locked 6-Stage Arc)
+
+Every episode MUST follow this exact **Netflix investigative pacing & narrative arc**, executed visually with **maximum tactile paper & newspaper craft**:
+
+1. **Stage 1 — Cold Open (*In Media Res*, `0:00–0:15`):** Open straight inside the highest-stakes date, place, or breaking proof — typewriter dateline on taped newsprint, real archival photo clipping, and a tense newspaper lower third (never a greeting).
+2. **Stage 2 — Silence Drop (`350ms`) + Spaced Netflix Title Card:** Cut to dark textured charcoal newsprint with a `350ms` silence drop, deep cello/sub-braam swell, and wide-tracked uppercase title (`1.0x -> 1.05x` slow push-in).
+3. **Stage 3 — Minimal Chapter Intertitle Slates (`PART I`, `PART II`, `PART III`):** Divide the investigation into crisp Netflix chapter dividers printed on dark charcoal archival paper with warm amber hairline rules.
+4. **Stage 4 — Visual Proof on Paper (Folded Maps, Torn Clippings & Witness Quotes):** Unfold creased vintage paper maps with red-ink route traces, burn away newspaper front pages into witness pull-quote clippings, and present charts/timelines directly on newsprint.
+5. **Stage 5 — The Bombshell Paper Slam + Emotional Breathing Beat:** Slam the core official evidence sheet forcefully onto the dark archival desk with yellow/teal highlighter sweeps and a crimson rubber-stamp impact (`-8°`), followed by a `1.5–2.5s` Netflix breathing beat so the weight lands.
+6. **Stage 6 — Closing Open Question & Paper Trail Brand Lockup:** End with one thought-provoking investigative question printed cleanly on dark newsprint, followed by the minimalist `PAPER TRAIL` lockup and fade-out.
+
 ## Permanent All-Paper & Newspaper Visual Law (Mandatory)
 
 1. **Paper Everywhere (Zero Flat Digital UI):** Every frame sits on either **Aged Newsprint / Parchment (`#EFE8D8` -> `#E4DAC2`)**, **Vintage Broadsheet Collage**, or a **Dark Charcoal Archival Desk (`#141311`)** with visible paper fiber grain, halftone dot texture, subtle `12fps` stop-motion paper jitter ("on twos"), soft contact shadows, torn deckle edges, masking tape strips, or red push-pins.
