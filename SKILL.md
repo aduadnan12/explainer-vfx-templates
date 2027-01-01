@@ -1,155 +1,111 @@
 ---
 name: explainer-vfx-templates
-description: Advanced high-velocity 2D motion-graphics and Netflix-style documentary editing blueprint (Pro V4.0) with locked Charon hi-IN voiceover and -14 LUFS sound design, cinema color grading, cold-open title cards, chapter intertitles, 2.5D parallax photo reconstruction, audio-waveform witness quotes, burning newspaper fire effects, key-point paper slams with yellow highlighter sweeps, 10 animated background templates, 15 transitions, 32 modular VFX templates, and frame-accurate SFX + J-cut/L-cut choreography for Hindi/Hinglish and English YouTube documentaries, essays, and 9:16 Reels.
+description: All-Paper & Newspaper Netflix Documentary editing blueprint (Pro V5.0) where every frame, map, chart, headline, photo, and transition lives on tactile aged paper, vintage newsprint, and dark archival desks. Features locked Charon hi-IN voiceover and -14 LUFS tactile paper sound design, folded paper/newspaper maps with red-ink route traces, burning newspaper fire reveals, torn-paper transitions, key-point paper slams with yellow highlighter sweeps, halftone photo clippings, rubber stamps, and Netflix chapter slates for 16:9 YouTube documentaries and 9:16 Reels.
 ---
-# Explainer VFX Templates (Pro V4.0 — Netflix Documentary Edition)
+# Explainer VFX Templates (Pro V5.0 — All-Paper & Newspaper Netflix Edition)
 
-A complete production blueprint combining **Netflix-grade prestige documentary editing** (cold-open tension montages, cinema color grading, chapter intertitles, 2.5D parallax archival photos, witness waveform quotes, deliberate J-cut/L-cut soundscapes) with **high-velocity 2D explainer VFX** (burning newspaper fire reveals, key-point desk paper slams with yellow highlight sweeps, 10 animated backgrounds, 15 transitions, 32 modular VFX templates, and frame-accurate SFX choreography).
+A complete **All-Paper & Vintage Newspaper** Netflix documentary production blueprint. Every single visual element — backgrounds, headlines, **maps**, charts, eyewitness quotes, archival photos, and transitions — MUST look physically printed, torn, taped, highlighted, or burned onto real paper and newsprint. **Never use glossy digital UI boxes, neon tech grids, or flat dark-mode radar screens.**
 
 ## When to Use
 
-- Producing Netflix-style investigative documentaries, true-crime/crisis explainers, sports documentaries, or high-retention 9:16 Reels.
-- Building HyperFrames, Remotion, After Effects, or FFmpeg edits that need cinema color grading, chapter slates, burning newspaper reveals, forceful desk paper slams with yellow-highlighted evidence, animated backdrops, rapid or cinematic transitions, charts, counters, stamps, and callouts.
-- Switching cleanly between **Netflix Cinema Mode** (deliberate, moody, atmospheric) and **High-Velocity Reel Mode** (fast, kinetic, punchy).
+- Producing **Paper Trail** investigative documentaries, historical deep dives, geopolitics, crisis explainers, or high-retention 9:16 Reels & 16:9 YouTube episodes.
+- Whenever a video requires a cohesive **hand-crafted newspaper, archival dossier, and printed paper-map world** paired with Netflix documentary pacing and tactile paper/ink sound design.
 
-## Locked Voiceover & Sound Design Standard (Default)
+## Permanent All-Paper & Newspaper Visual Law (Mandatory)
+
+1. **Paper Everywhere (Zero Flat Digital UI):** Every frame sits on either **Aged Newsprint / Parchment (`#EFE8D8` -> `#E4DAC2`)**, **Vintage Broadsheet Collage**, or a **Dark Charcoal Archival Desk (`#141311`)** with visible paper fiber grain, halftone dot texture, subtle `12fps` stop-motion paper jitter ("on twos"), soft contact shadows, torn deckle edges, masking tape strips, or red push-pins.
+2. **All Maps Must Be Printed Paper / Newspaper Maps:** Whenever showing any geographic location, border, route, or conflict zone, render it as a **vintage folded paper map or broadsheet newspaper atlas** — complete with warm cream/sepia paper terrain, subtle crease/fold lines, serif typography, dashed ink borders, hand-drawn **red/amber felt-marker route traces**, red push-pins, and torn-paper edges. Never use digital blue/neon radar maps.
+3. **Newspaper Front-Page & Clipping Framing:** Headlines, breaking dates, stats, and witness quotes are styled like **real printed newspaper mastheads, broadsheet columns, and torn press clippings** (`SERIF` bold headlines, hairline column dividers, halftone monochrome/muted archival photos, and printed `COURTESY:` credit lines).
+4. **Netflix Prestige Pacing + Tactile Paper Energy:**
+   - **16:9 YouTube Mode:** `3.5–5.5s` deliberate holds, `2.39:1` cinema letterbox option, `350ms` silence drops before title cards, `0.4–0.9s` J-cuts/L-cuts.
+   - **9:16 Reel Mode:** `1.8–3.0s` kinetic cadence, strict Reels/Shorts safe zones (`y: 175..1560`, `x: 62..960` on `1080×1920`).
+
+## Locked Voiceover & Tactile Sound Design Standard
 
 - **Voiceover:** Google TTS `Charon` (`hi-IN`) at natural `1.0x` investigative documentary tone and pacing.
-- **Score & Ducking:** Somber cello/piano investigative score ducked **`-18` to `-22 dB`** under voiceover, swelling smoothly during title cards (`15–20s`) and chapter intertitle slates.
-- **Ambient Room Tone / Wind Bed:** Subtle real-world atmospheric bed (mountain wind, rain, room tone, or distant ambience) layered at **`-28` to `-34 dB`**.
-- **Master Loudness:** Strictly mastered to **`-14 LUFS`** (`-1.5 dBTP` true-peak ceiling) with **J-cuts / L-cuts (`0.4–0.9s`)** across scene transitions.
+- **Score & Ducking:** Somber cello/piano documentary score (`summit_of_lost_causes` style) ducked **`-18` to `-22 dB`** under voiceover, swelling smoothly during title cards and chapter slates.
+- **Ambient Bed:** Subtle real-world atmospheric room tone / wind / distant ambience at **`-28` to `-34 dB`**.
+- **Master Loudness:** Strictly mastered to **`-14 LUFS`** (`-1.5 dBTP` ceiling) with **J-cuts / L-cuts (`0.4–0.9s`)**.
 
-## Dual Pacing Modes & Motion Velocity Rules
+## Tactile Paper & Documentary SFX Sync Engine
 
-Choose the mode that matches the format (or blend Netflix Cold Open -> High-Velocity Evidence):
+Trigger every SFX **1–2 frames (`33–66ms`) BEFORE** the visual peak:
 
-- **Netflix Documentary Mode (16:9 Long-Form / Prestige Shorts):** `3.5–6.0s` deliberate camera holds, smooth `1.0x -> 1.06x` slow dolly-ins on archival photos, mandatory `0.4–0.9s` **J-cuts / L-cuts** across scene changes, `300–500ms` silence drops before twists, and `1.5–2.5s` breathing room after heavy emotional facts.
-- **High-Velocity Explainer Mode (9:16 Reels / Hooks):** `1.5–2.5s` visual cadence in hooks and `2.5–3.5s` in body sections with strict Reels/Shorts safe zones (`y: 175..1560`, `x: 62..960` on `1080×1920`).
-
-### Core Rules (Both Modes)
-1. **Hook first, greeting later.** Open directly *in media res* with high-stakes visual proof, timestamped evidence, or a shocking twist — never a generic greeting in the first 35–45 seconds.
-2. **Key-Point Paper Slam Rule.** Whenever a crucial fact, turning point, or core proof is spoken, slam a crisp document sheet forcefully onto the dark table containing the exact topic-specific information inside, and immediately sweep a **yellow highlighter line** across the spoken key phrase.
-3. **Snappy easing curves (never linear).**
-   - **Snap-in:** `cubic-bezier(0.16, 1, 0.3, 1)` (`6–10f` at 30fps) for cards, lower thirds, and headlines.
-   - **Pop overshoot:** `cubic-bezier(0.34, 1.56, 0.64, 1)` (`5–8f`) for icons, badges, stamps, and keyword pills.
-   - **Whip / Rush:** `cubic-bezier(0.85, 0, 0.15, 1)` (`6–8f`) for whip-pans, zooms, and split wipes.
-   - **Cinema Drift:** `ease-in-out` slow `1.0x -> 1.06x` dolly for Netflix archival shots and title cards.
-4. **Analogy before jargon.** Show an everyday visual metaphor first, then display the technical term or acronym.
-5. **Open loops around CTAs.** Leave an unanswered question immediately after any mid-video bridge and pay it off at the end.
-6. **Pattern interrupt before heavy data.** Drop a `1.5–2.5s` visual or sonic reset right before dense reports or charts.
-
-## Netflix Cinema Color & Film Look
-
-- **Color Palettes (pick 1 per episode):**
-  - *Cold Slate & Amber* (investigations, disasters, true crime): deep `#0D1117` shadows, muted slate-blue highlights, warm amber `#F59E0B` focal accents.
-  - *Teal & Crushed Charcoal* (tech, cyber, finance): `#0E131A` base, cyan/teal `#2DD4BF` highlights, subtle crimson `#EF4444` alert accents.
-  - *Warm Tungsten & Deep Shadow* (sports, biographies): warm charcoal `#141210`, tungsten gold `#FBBF24`, deep cinema contrast.
-- **Film Texture:** Add subtle `4–6%` 35mm fine grain, soft edge vignette, and optional `2.39:1` anamorphic letterbox bars (for 16:9 cinema cuts). Never use harsh oversaturated neon gradients on documentary footage.
-
-## Frame-Accurate SFX, Ambience & Audio Mix Engine
-
-Trigger impact/whoosh SFX **1 to 2 frames (`33–66ms`) BEFORE** the visual peak so cuts feel physical. Layer subtle real-world ambient room tone (wind, snow, rain, distant stadium, radio static) at **`-28` to `-34 dB`** under the score for Netflix realism.
-
-| Motion / Visual Event | Paired SFX Cue | Timing & Mix Level |
+| Paper / Newspaper Visual Event | Paired SFX Cue | Timing & Mix Level |
 | :--- | :--- | :--- |
-| Key-point paper slam + yellow line | Heavy paper slap/thud on desk + dry marker scrape | `0f` slam (`-8 dB`), `+4f` scrape (`-14 dB`) |
-| Burning newspaper / fire burn | Match strike + crackling flame whoosh | `-2f` strike, crackle through burn; `-9 dB` |
-| Netflix title card / chapter slate | `350ms` silence drop + deep sub-braam / cello swell | `0f` swell on reveal; `-9 dB` |
-| Lower third / archival timestamp | Subtle soft digital tick or cloth whoosh | `-1f` lead; `-15 dB` under VO |
-| Witness audio waveform quote | Soft tape-play click + subtle room-tone bed | `0f` click; `-14 dB` |
-| Whip-pan / fast slide-in | Tight air whoosh / swish | `-2f` lead; `-10 dB` under VO |
-| Keyword pop / badge / pin | Crisp pop / bubble click | `-1f` lead; `-12 dB` under VO |
-| Slam headline / shocking stat | Sub-bass thump + metallic hit | `0f` on peak; `-8 dB` under VO |
-| Rubber stamp (`EXPOSED`/`INQUIRY ORDERED`) | Heavy wood-ink stamp thud + bass punch | `0f` impact; `-8 dB` under VO |
-| Live PDF highlighter sweep | Dry felt-marker scrape | Continuous during sweep; `-14 dB` |
-| Fanned paper stack / tear wipe | Crisp paper rustle / rip | `-1f` lead; `-11 dB` under VO |
-| Odometer / stat counter roll | Rapid mechanical ticks + soft ding | Ticks during roll, ding on lock |
-| SVG red-pen circle / arrow draw | Pen scratch / chalk stroke | Synced to `stroke-dashoffset` |
-| Polaroid freeze / flash wipe | DSLR shutter snap + eject whirr | `-1f` lead; `-10 dB` under VO |
-| X-ray / blueprint laser scan | Low sci-fi scanner hum + lock beep | During scan sweep; `-13 dB` |
-| Glass crack / shatter reveal | Sharp glass crack/shatter + sub-drop | `0f` impact; `-9 dB` under VO |
-| Typewriter / terminal decode | Mechanical key clacks + carriage bell | Synced per char; `-14 dB` |
-| RGB glitch / error stat | Short digital static zap (`120ms`) | Exact glitch frames; `-12 dB` |
-| Map pin-drop / radar scan | Sonar ping + crisp click | `-1f` lead; `-12 dB` under VO |
-| Meme / reaction break | Vinyl scratch or punchy riser-cut | Clean cut into reaction audio |
+| Key-point paper slam + yellow highlight | Heavy paper slap/thud on desk + dry felt-marker scrape | `0f` slam (`-8 dB`), `+4f` scrape (`-14 dB`) |
+| Burning newspaper fire reveal | Match strike + crackling flame whoosh | `-2f` strike, crackle through burn; `-9 dB` |
+| Torn-paper / ripped-edge wipe | Crisp physical paper tear / rip | `-1f` lead; `-10 dB` under VO |
+| Folded paper map unfold + red-ink route | Paper map crinkle/unfold + dry pen/marker scratch | `0f` unfold, continuous scratch; `-12 dB` |
+| Netflix newsprint title card / chapter slate | `350ms` silence drop + deep cello/sub-braam swell | `0f` swell on reveal; `-9 dB` |
+| Rubber stamp (`EXPOSED`/`VERIFIED`/`INQUIRY`) | Heavy wood-ink stamp thud + bass punch | `0f` impact + 3f micro-shake; `-8 dB` |
+| Halftone photo clipping / Polaroid drop | DSLR shutter snap + crisp paper drop | `-1f` lead; `-10 dB` under VO |
+| Typewriter dateline / archive decode | Mechanical typewriter key clacks + carriage bell | Synced per char; `-14 dB` |
+| Newspaper press-clipping counter / odometer | Rapid mechanical clicks + soft lock ding | Ticks during roll, ding on lock |
+| Fanned dossier stack reveal | Crisp multi-sheet paper rustle | `-1f` lead; `-11 dB` under VO |
+| Witness clipping audio-waveform quote | Soft tape-play click + muted room-tone bed | `0f` click; `-14 dB` |
 
-## 10 Animated Background Templates (Drop-In Backdrops)
+## 8 All-Paper & Newspaper Background Templates
 
-1. **Dark Charcoal Evidence Desk (`#121417` -> `#1c2026`):** Matte slate desk with soft vignette and slow-drifting dust motes.
-2. **Moving Blueprint & Graph-Paper Grid:** Subtle parallax engineering grid with faint crosshair coordinates.
-3. **Neon Tech Circuit Pulse:** Dark indigo/purple canvas with animated circuit traces and travelling light nodes.
-4. **Vintage Halftone & Newspaper Collage Wall:** Slowly drifting monochrome newspaper clippings and warm 12fps film grain.
-5. **Topographic & Radar Map Grid:** Slate-blue elevation contour lines with a faint sweeping radar line.
-6. **Crumpled Kraft / Torn Parchment Texture:** Warm cream/beige tactile paper jittering subtly on twos (`12fps`).
-7. **Kinetic Repeating Typography Wall:** Oversized low-opacity (`6–10%`) diagonal scrolling topic words.
-8. **Smoky Floodlight Arena:** Deep emerald/charcoal atmospheric haze with soft diagonal stadium light beams.
-9. **Terminal Code Rain & Live Ticker Tape:** Faint monospace scrolling data streams or financial ticker bars.
-10. **CRT Scanline & VHS Archive Canvas:** Subtle horizontal scanlines, mild phosphor vignette, and micro-tracking grain.
+1. **Aged Broadsheet Newspaper Wall:** Slowly drifting vintage monochrome newsprint columns, halftone dot texture, and `12fps` paper grain.
+2. **Dark Charcoal Archival Desk (`#141311` -> `#1E1C19`):** Matte dark wooden/slate evidence desk with overhead warm tungsten spotlight and drifting paper dust motes (best behind bright cream paper slams and torn clippings).
+3. **Crumpled Parchment & Kraft Paper Canvas:** Warm cream/beige tactile paper (`#EFE8D8`) with subtle crease shadows jittering on twos (`12fps`).
+4. **Folded Vintage Paper Atlas Base:** Aged sepia/cream paper terrain with subtle printed elevation hachures, grid lines, and paper-fold creases (mandatory base for ALL maps).
+5. **Torn Manila Case-Folder Desk:** Warm manila folder tabs (`CASE FILE #01`, `CONFIDENTIAL`) layered over dark archival table.
+6. **Halftone Editorial Press Proof:** High-contrast black-ink-on-newsprint halftone pattern with subtle ink bleed and registration marks.
+7. **Pinned Cork & Red-Thread Evidence Board:** Dark textured archival board with taped newspaper cutouts, Polaroids, and hand-drawn red string connections.
+8. **Charred Ash & Burnt Newsprint Backdrop:** Dark smoked paper texture with faint drifting embers (for major plot twists and high-stakes reveals).
 
-## 15 Pro Transition Templates
+## 10 Paper & Newspaper Transitions
 
-1. **Burning Newspaper Fire Burn (`10–16f`)**
-2. **Warm Amber Flash Wipe (`6–10f`)**
-3. **Directional Whip-Pan Blur (`6–8f`)**
-4. **Match-Cut Zoom Tunnel (`10–14f`)**
-5. **Paper Tear / Ripped-Edge Wipe (`8–12f`)**
-6. **Ink Bleed / Luma Matte Reveal (`10–14f`)**
-7. **Kinetic Mask Bar Wipe (`6–10f`)**
-8. **Split-Shutter / Venetian Slice (`6–8f`)**
-9. **Camera Flash + Film Burn (`6–9f`)**
-10. **Glitch RGB Split Cut (`4–6f`)**
-11. **Desk Pullback Transition (`12–15f`)**
-12. **Whip-Spin 90° Rotation (`6–8f`)**
-13. **Halftone / Film-Strip Roll (`8–10f`)**
-14. **Glass Shatter / Freeze-Crack Cut (`6–10f`)**
-15. **Audio J-Cut / L-Cut Bridge (`0.4–0.9s`)**
+1. **Burning Newspaper Fire Burn (`10–16f`):** Glowing molten orange-gold ember edge (`#ff6a00` -> `#ffd166`) eats across a broadsheet page with ash curl + match-strike & fire whoosh SFX.
+2. **Torn-Paper / Ripped-Edge Wipe (`8–12f`):** Jagged white-fiber torn paper edge peels away the current scene revealing the next paper layer + crisp paper rip SFX.
+3. **Newspaper Page Flip / Fold Wipe (`8–12f`):** Broadsheet page folds or turns across frame with realistic paper crease shadow + paper rustle SFX.
+4. **Desk Pullback Transition (`12–15f`):** Full-screen clipping shrinks with perspective tilt onto the dark archival desk alongside new evidence sheets.
+5. **Ink Bleed / Luma Matte Reveal (`10–14f`):** Organic black printer's-ink spread dissolves cleanly into the next newspaper plate.
+6. **Masking-Tape Strip Wipe (`6–10f`):** Translucent cream masking tape strips slap across the frame to carry the transition + tape pull SFX.
+7. **Camera Flash + Halftone Freeze (`6–9f`):** 2-frame exposure flash freezes an archival photo into a printed newspaper halftone clipping + DSLR shutter snap.
+8. **Paper Stack Shuffle Cut (`6–8f`):** Rapid 3-sheet fanned paper shuffle wipes into the next evidence file + brisk paper rustle.
+9. **Highlighter Bar Sweep Wipe (`6–10f`):** Oversized translucent yellow/amber highlighter stroke sweeps across frame revealing the next headline.
+10. **Audio J-Cut / L-Cut Bridge (`0.4–0.9s`):** Next scene's score, ambient wind, or paper rustle enters before the visual cut.
 
-## 32 Modular VFX, 2D Motion & Netflix Documentary Templates
+## 24 Signature All-Paper & Newspaper VFX Modules
 
-### Core Evidence & Documentary Modules (01–08)
-1. **Opening 3D Metaphor Cinema**
-2. **Topic-Matched Studio Backdrop**
-3. **Floating Phone Mockup Stage**
-4. **Live PDF Highlighter Sweep**
-5. **Fanned Paper Stack Reveal**
-6. **Zoom-to-Number Chart Pan**
-7. **Rounded Reaction Frame (Pattern Interrupt)**
-8. **Minimal Source-Credit Pill (`COURTESY:`)**
+### Maps & Geographic Storytelling (All on Paper)
+1. **Folded Paper Map & Red-Ink Route Trace:** Aged creased paper map with vintage serif labels, dashed ink borders, red push-pins, and animated felt-marker route lines + paper unfold & pen-scratch SFX.
+2. **Torn Newspaper Map Cutout:** Regional paper map torn cleanly out of a newspaper and taped onto the dark archival desk with masking tape corners + zoomed callout circles.
+3. **Hand-Drawn Red-Pen Map Annotations:** Animated `stroke-dashoffset` red-ink circles, arrows, and cross-outs drawn directly onto the printed paper map.
 
-### High-Velocity 2D Motion-Graphic Modules (09–16)
-9. **Kinetic Slam & Word-Pop Typography**
-10. **Animated Odometer Counter & Bar Race**
-11. **Hand-Drawn SVG Red-Pen Callouts**
-12. **Split-Screen VS / Before-After Board**
-13. **Horizontal Scrubbing Timeline Bar**
-14. **Evidence Pinboard & Red-Thread Connect**
-15. **Map Pin-Drop & Route-Trace Overlay**
-16. **Impact Shake & Chromatic Glitch Pulse**
+### Newspaper & Evidence Hero Modules
+4. **Key-Point Paper Slam & Yellow Highlight Sweep:** Whenever a core fact is spoken, a crisp cream dossier/newspaper clipping slams onto the dark desk (`scale 1.22x -> 1.0x`, `-1.5°` tilt, 3f micro-shake) populated with topic-specific printed text, followed immediately (`+4f`) by an animated **yellow (`#FACC15`) or amber/teal highlighter sweep** + paper slap & marker scrape SFX.
+5. **Burning Newspaper Front-Page Reveal:** Custom-typeset broadsheet front page (`MASTHEAD`, dateline, bold serif headline, faux columns) ignites with molten ember edge and burns away to reveal the next scene.
+6. **Redacted Classified Dossier & Rubber Stamp Slam:** Black ink redaction bars wipe away to expose hidden facts, followed by a distressed crimson/ink rubber stamp (`EXPOSED`, `VERIFIED`, `INQUIRY ORDERED`, `CLASSIFIED`) slamming down at `-8°` with micro-shake.
+7. **Fanned Newspaper Clipping Stack:** 3–4 tilted archival press clippings fan out across the dark desk with soft drop shadows.
+8. **Magnifying Glass / Editorial Loupe Scan:** Subtle circular glass magnifier glides over fine newsprint text or archival photos zooming `1.35x` onto the key line.
+9. **Taped Halftone Photo Clipping (2.5D Archival):** Real open-licensed archival photos rendered inside torn/taped newspaper cutouts with subtle halftone grain, slow `1.0x -> 1.06x` dolly, and printed `COURTESY:` credit line.
+10. **Polaroid / Press-Photo Desk Drop:** Archival photo drops onto the paper desk inside a warm off-white border with typewriter caption.
 
-### Burning, Tactile & Investigative Hero VFX (17–25)
-17. **Burning Newspaper / Paper Fire Reveal**
-18. **Redacted Classified Doc & Rubber Stamp Slam**
-19. **Magnifying Glass / Spotlight Lens Scan**
-20. **Polaroid Freeze-Frame & Desk Drop**
-21. **X-Ray / Blueprint Laser Scan Sweep**
-22. **Glass Fracture / Shatter Twist**
-23. **Typewriter / Cipher Text Decode**
-24. **2.5D Parallax Cutout & Rack Focus**
-25. **Key-Point Paper Slam & Yellow Line Highlight**
+### Data, Quotes & Timeline on Paper
+11. **Newspaper Bar Chart & Stat Infographic:** Editorial ink-printed bar/column charts directly on newsprint with hand-drawn yellow highlighter emphasis on the winning/shocking column.
+12. **Printed Odometer / Press-Ticket Stat Cards:** Torn ticket/index-card stat blocks with rolling numbers and ink-stamp borders.
+13. **Split-Screen Newspaper VS / Before-After Sheet:** Dual column broadsheet layout comparing two timelines, heights, or policies separated by a bold printed ink rule.
+14. **Horizontal Paper-Strip Scrubbing Timeline:** Torn chronological ticker strip sliding across the lower third with red-ink milestone pins.
+15. **Witness Newspaper Pull-Quote + Ink Waveform:** Torn press-clipping quote card with serif quotation marks, subtle ink-printed live VO-reactive waveform, and attribution line.
+16. **Typewriter Dossier Dateline & Metadata:** Monospace ink typewriter text (`JAN 01, 2027 • GUREZ SECTOR`) clacking onto a taped label strip.
 
-### Netflix Documentary Signature Modules (26–32)
-26. **Cold-Open Tension Montage + Spaced Title Card**
-27. **Minimal Chapter Intertitle Slate (`PART I` / `THE BLACKOUT`)**
-28. **Netflix Archival Lower Third & Monospace Dateline**
-29. **2.5D Archival Photo Depth Reconstruction**
-30. **Spotlight Evidence Wall & Slow Dolly Pan**
-31. **Witness / Official Audio-Waveform Quote Card**
-32. **Netflix Emotional Breathing Beat**
+### Netflix Documentary Framing (Paper Edition)
+17. **Cold-Open Paper Tension Montage + Spaced Title Card:** Start *in media res* on real archival clippings/photos -> `350ms` silence drop -> full-screen **Netflix Title Card** set on dark textured newsprint/charcoal paper with wide-tracked typography and deep cello/braam swell.
+18. **Minimal Archival Chapter Intertitle Slate (`PART I` / `THE PAPER TRAIL`):** Textured charcoal paper frame with warm amber hairline rule and serif/mono chapter title.
+19. **Newspaper Lower Third & Masking-Tape Tag:** Asymmetric lower-left torn-paper identity strip with amber/crimson ink edge sliding in cleanly.
+20. **Spotlight Evidence Pinboard & Slow Dolly Pan:** Warm tungsten spotlight gliding across pinned newspaper clippings, paper maps, and red-thread connections on dark board.
+21. **Blueprint / Printed Technical Diagram on Aged Paper:** Engineering/structural cross-sections printed like vintage patent drawings or newspaper technical diagrams on cream/sepia paper (never glowing neon sci-fi HUDs).
+22. **Kinetic Cut-Out Ransom/Headline Word Pop:** Bold newspaper-cutout words slapping onto screen on vocal beats.
+23. **Minimal Printed Source-Credit Pill (`COURTESY:`):** Clean newsprint/charcoal attribution strip anchored inside safe zones on every real photo, map, or report.
+24. **Netflix Emotional Breathing Beat:** `1.5–2.5s` atmospheric hold on a taped archival photograph or printed headline with bare cello score before cutting.
 
 ## Gotchas
 
-- Never stack busy motion backgrounds behind dense PDF text or charts; switch to a calm dark desk canvas (`#121417`).
-- On **Template 25 (Key-Point Paper Slam)**, always tailor the printed text inside the paper to the exact spoken topic — never leave generic placeholder lines — and sync the yellow highlight sweep directly to the narrator's key words.
-- Keep burning newspaper / fire overlays crisp (`10–16f`) with dark charcoal behind embers so orange sparks pop cleanly.
-- In Netflix Documentary Mode, avoid cheesy cartoon memes on tragic/serious topics; use serious news stings, silence drops, and chapter slates instead.
-- Never omit `COURTESY:` credit pills on third-party clips, archival photographs, or research papers.
+- **Zero Digital Gloss:** Never revert to glowing neon gradients, dark sci-fi radar maps, or glassy SaaS dashboard cards — every map, chart, and card must feel like physical ink on paper/newsprint.
+- **Map Rule:** Every map MUST sit on folded/aged paper with printed serif labels, crease lines, and red-ink/marker route traces.
+- **Topic-Specific Print:** Always typeset real topic-specific headlines, dates, and facts inside every newspaper clipping and Paper Slam sheet — never placeholder lorem ipsum.
+- **Safe Zones & Credits:** Keep all key text inside `y: 175..1560`, `x: 62..960` for 9:16 Reels (or inside `2.39:1` letterbox for 16:9), and always include printed `COURTESY:` credits on real photos and data sources.
